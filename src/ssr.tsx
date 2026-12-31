@@ -100,6 +100,10 @@ export const albumSsrPlugin = defineSsrPlugin({
       ssr.addPage({
         id: "album",
         match: (path) => (path === "/album" ? {} : null),
+        mirrorPaths: ({ locales, defaultLocale }) => [
+          "/album",
+          ...locales.filter((l) => l !== defaultLocale).map((l) => `/${l}/album`),
+        ],
         async load({ db, locale, preloadedSite }) {
           const site = preloadedSite as unknown as Record<string, unknown>;
           const i18n = (site?.i18n ?? {}) as { defaultLocale?: string };
