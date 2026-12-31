@@ -99,7 +99,10 @@ export const albumSsrPlugin = defineSsrPlugin({
     ctx.onDispose(
       ssr.addPage({
         id: "album",
-        match: (path) => (path === "/album" ? {} : null),
+        match: (path) => {
+          const norm = path.replace(/\/index\.html$/i, "").replace(/\/+$/, "") || "/";
+          return norm === "/album" ? {} : null;
+        },
         mirrorPaths: ({ locales, defaultLocale }) => [
           "/album",
           ...locales.filter((l) => l !== defaultLocale).map((l) => `/${l}/album`),
