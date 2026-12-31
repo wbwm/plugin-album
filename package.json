@@ -1,0 +1,30 @@
+{
+  "name": "@wbwm/plugin-album",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "files": [
+    "rin.plugin.json",
+    "src"
+  ],
+  "exports": {
+    "./ssr": "./src/ssr.tsx",
+    "./rin.plugin.json": "./rin.plugin.json"
+  },
+  "scripts": {
+    "check": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@openrin/jsx": "^1.2.2",
+    "@openrin/plugin-kernel": "^1.2.2",
+    "@openrin/theme-sdk": "^1.2.2",
+    "@openrin/ui": "^1.2.2"
+  },
+  "devDependencies": {
+    "@openrin/jsx": "1.2.3",
+    "@openrin/plugin-kernel": "1.2.3",
+    "@openrin/theme-sdk": "1.2.3",
+    "@openrin/ui": "1.2.3",
+    "typescript": "^5.8.3"
+  }
+}

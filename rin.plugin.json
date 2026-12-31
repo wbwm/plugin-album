@@ -1,0 +1,18 @@
+{
+  "manifestVersion": 2,
+  "id": "album",
+  "kind": "plugin",
+  "name": "Album",
+  "version": "1.0.0",
+  "author": "wbwm",
+  "description": "Aggregate all published post covers and moment images into an album page",
+  "i18n": {
+    "zh-CN": { "name": "相册", "description": "把已发布文章封面与动态图片集中展示为相册页" },
+    "zh-TW": { "name": "相簿", "description": "將已發布文章封面與動態圖片集中展示為相簿頁" },
+    "ja": { "name": "アルバム", "description": "公開記事のカバー画像とつぶやきの画像をアルバムページにまとめる" },
+    "en": { "name": "Album", "description": "Aggregate published post covers and moment images into an album page" }
+  },
+  "defaultEnabled": true,
+  "affectsPublicSite": true,
+  "ssr": "./src/ssr.tsx"
+}
