@@ -14,5 +14,6 @@
   },
   "defaultEnabled": true,
   "affectsPublicSite": true,
+  "workerRoutes": ["/album", "/album/"],
   "ssr": "./src/ssr.tsx"
 }
